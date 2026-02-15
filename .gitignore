@@ -1,0 +1,11 @@
+/vendor/
+/runtime/
+/web/assets/
+/web/uploads/
+/config/params-local.php
+/.idea/
+/.vscode/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
